@@ -1,0 +1,14 @@
+test_both (test_darvas.Tests.test_both) ... ok
+test_down (test_darvas.Tests.test_down) ... ok
+test_equal_resets (test_darvas.Tests.test_equal_resets) ... ok
+test_fixed_and_no_lookahead (test_darvas.Tests.test_fixed_and_no_lookahead) ... ok
+test_higher_and_floor (test_darvas.Tests.test_higher_and_floor) ... ok
+test_intraday_return_is_distinct (test_darvas.Tests.test_intraday_return_is_distinct) ... ok
+test_legacy_fixture (test_darvas.Tests.test_legacy_fixture) ... ok
+test_official_parser (test_darvas.Tests.test_official_parser) ... ok
+test_quality (test_darvas.Tests.test_quality) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.412s
+
+OK
